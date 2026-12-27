@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi there, I'm a BCA AI Student 👋
 
-<!--
-**Divyang-xd/Divyang-xd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 👨‍💻 About Me
+- BCA student specializing in Artificial Intelligence.
+- Interested in Python, Machine Learning and Web Development.
+- Currently improving my programming skills.
+- Looking for IT Internship opportunities.
 
-Here are some ideas to get you started:
+## 🛠️ Technical Skills
+- Python (Beginner)
+- HTML & CSS
+- Streamlit & Flask
+- SQL & SQLite
+- Pandas & NumPy
+- Machine Learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Projects
+- Loan Approval Prediction System
+- AI Business Proposal Generator
+
+## 🔗 Connect With Me
+[LinkedIn Profile](https://www.linkedin.com/in/divyang-patel-636686453)
